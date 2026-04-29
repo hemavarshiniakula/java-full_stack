@@ -1,0 +1,38 @@
+body{
+    background-color: bisque;
+}
+.border{
+    border: 2px solid black;
+    height:50vh;
+    width:40%;
+     padding-top: 50px ;
+     margin:100px;
+
+}
+.calculator{
+     align_item:center;
+     justify-content: center;
+     display: flex;
+     padding:8px;
+}
+.display{
+    border:2px solid black;
+    height:40px;
+    width: 200px;
+    padding:10px;
+    position: relative;
+    left:40px;
+    background-color:rgb(172, 181, 183);
+}
+.cal{
+      display: grid;
+    grid-template-columns: 10px 10px 10px 10px;
+    row-gap: 20px;
+    column-gap: 20px;
+    postion:relative;
+    justify-content: center;
+    padding:90px;
+}
+
+
+
