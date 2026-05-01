@@ -1,0 +1,75 @@
+.card{
+            display: flex;
+            justify-content: center;
+            margin-top: 100px;
+           }
+        .idcard{
+            border:1px solid black;
+            margin:10px;
+            padding: 15px;
+            height: 500PX;
+            width: 400PX;
+        }
+        .header{
+               text-align: center;
+                margin-top: 10px;
+        }
+        .B{
+            border:1px solid black;
+           margin-top: 20PX;
+            padding: 9px;
+            color: aliceblue;
+            background-color: palevioletred;
+        }
+        .I{
+            border:1px solid black;
+            margin-top: 20PX;
+            padding: 9px;
+            background-color: yellow;
+             color: aliceblue;
+        }
+        .T{
+            border:1px solid black;
+            margin-top: 20PX;
+            padding: 9px;
+            background-color: goldenrod;
+             color: aliceblue;
+        }
+        .S{
+            border:1px solid black;
+            margin-top: 20PX;
+            padding: 9px;
+            background-color: blue;
+             color: aliceblue;
+        }
+        .place{
+            text-align:center ;
+            font-size:25px; 
+            color: green;
+            text-transform: uppercase;
+        }
+        .name{
+            text-align: center;
+            color: deeppinkx;
+        }
+        .affiliate{
+            text-align: center;
+        }
+        .photo{
+            display: flex;
+            justify-content: center;
+         }
+        .details{
+            text-align: center;
+        }
+        .sign{
+            text-align: right;
+        }
+        .side{
+            position: absolute;
+            display:flex;
+            height:100px;
+            width:8x;
+            top:300px;
+            font-size: 10px;
+        }
